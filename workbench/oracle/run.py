@@ -143,6 +143,8 @@ def main():
         launcher = """
 import os, sys, pytest
 from sqlalchemy.engine import URL
+import utils.transport
+import utils.session
 url = URL.create('oracle+oracledb', username=os.environ['ORACLE_USER'],
     password=os.environ['ORACLE_PASSWORD'],
     query={'dsn': os.environ['ORACLE_DSN']})
